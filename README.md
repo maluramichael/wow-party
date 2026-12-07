@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=wow-party)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=wow-party)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=wow-party)
 <!-- links:end -->
 
 Live-Dashboard für die Playerbots-Party auf dem WoW-3.3.5a-Server (AzerothCore + mod-playerbots).
@@ -97,3 +98,5 @@ web/src/lib/              useParty (Socket, Toasts, Pending), Formatierung, WoW-
 web/src/components/       Karten, Detail-Drawer, Taschen/Ausrüstung/Werte/Quests, Log, Aktionen
 scripts/screenshots.mjs   UI-Smoke-Test + Screenshots
 ```
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=wow-party).
